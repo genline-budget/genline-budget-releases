@@ -1,0 +1,33 @@
+{
+ "format": "genline-merchants",
+ "v": 1,
+ "version": 1,
+ "published": "2026-12-13T18:03:41.533Z",
+ "entries": [
+  {
+   "k": "CANLIFE FM ING INS",
+   "c": "c-life-insurance"
+  },
+  {
+   "k": "CANLIFE ING INS",
+   "c": "c-life-insurance"
+  },
+  {
+   "k": "IPCWEALTH MTF",
+   "c": "c-investments-savings"
+  },
+  {
+   "k": "PYT TO",
+   "c": "c-interest-charges"
+  },
+  {
+   "k": "TIMMINS TAX",
+   "c": "c-property-tax"
+  },
+  {
+   "k": "TOYOTA FINANCE RLS",
+   "c": "c-vehicle-payments"
+  }
+ ],
+ "sig": "TNMXK3Vp07tJ3D5ARuO3pimFhKDL9mpa8oP6DBnITXAw3esJhrz2N8Q14dROy8G-1aEHdYugDTWWp7je7skpTA"
+}
