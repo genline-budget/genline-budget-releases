@@ -1,8 +1,8 @@
 {
  "format": "genline-defaults",
  "v": 1,
- "version": 1,
- "published": "2026-12-14T11:35:44.290Z",
+ "version": 2,
+ "published": "2026-12-14T11:38:49.355Z",
  "categories": [
   {
    "id": "c-rent",
@@ -310,7 +310,7 @@
   },
   {
    "id": "c-investments-savings",
-   "name": "Investments / Savings",
+   "name": "General Savings",
    "group": "Savings and investments",
    "kind": "expense",
    "type": "fixed",
@@ -318,7 +318,7 @@
   },
   {
    "id": "c-resp",
-   "name": "RESP",
+   "name": "RRSP",
    "group": "Savings and investments",
    "kind": "expense",
    "type": "fixed",
@@ -780,8 +780,21 @@
    "name": "Exclude from Budget",
    "group": "Not budget spending",
    "kind": "excluded"
+  },
+  {
+   "id": "c-tfsa",
+   "name": "TFSA",
+   "group": "Savings and investments",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
   }
  ],
+ "notice": {
+  "id": "be587d1e",
+  "text": "TEST",
+  "audience": "everyone"
+ },
  "inbox": {
   "link": "https://genierfinancialservices10-my.sharepoint.com/:f:/g/personal/cory_kingsbury_genierfinancial_com/IgBtM0FpyxNTRZZBmMLW3geLATtgcn6uN4EgRn3KGIxoq50",
   "key": {
@@ -793,5 +806,5 @@
    "y": "FqCTD5CpLDx6KW8hpW9NPNwDIxS0xpWyppy6NWgvDuI"
   }
  },
- "sig": "-T96KkwJ14I9SUn_p-nHU8mVaMxOXZ7ymlEy99rUoOwzv0J4GiocbcrCM46-UEgFtj3vxlLnY9HeAteKn5tvtg"
+ "sig": "BqGwSckFKreYH8EOVmGZPrm90ayfVI4eNNeQqXJgY_2WqKcWJ1wlBJYcIdbuQj6WtejJF3i_RUMmRE0tSUMqIQ"
 }
