@@ -1,8 +1,8 @@
 {
  "format": "genline-defaults",
  "v": 1,
- "version": 2,
- "published": "2026-12-14T11:38:49.355Z",
+ "version": 3,
+ "published": "2026-12-14T11:47:24.853Z",
  "categories": [
   {
    "id": "c-rent",
@@ -791,8 +791,8 @@
   }
  ],
  "notice": {
-  "id": "be587d1e",
-  "text": "TEST",
+  "id": "80e5b98c",
+  "text": "Welcome! Genline is new and still under development, if you see any issues or have suggestions, please report a bug or idea found at your bottom left. If you notice an update, please update right away. Thank you for piloting Genline Budget!",
   "audience": "everyone"
  },
  "inbox": {
@@ -806,5 +806,5 @@
    "y": "FqCTD5CpLDx6KW8hpW9NPNwDIxS0xpWyppy6NWgvDuI"
   }
  },
- "sig": "BqGwSckFKreYH8EOVmGZPrm90ayfVI4eNNeQqXJgY_2WqKcWJ1wlBJYcIdbuQj6WtejJF3i_RUMmRE0tSUMqIQ"
+ "sig": "X-MFgMpHRDJhoFG7EtooVbJuzGRaOLrD5NhK3wI_AMXuXebwjnoYP7Yiu1aC061EzWyDuXVeLKQChhYKmpi-6g"
 }
