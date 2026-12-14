@@ -1,0 +1,797 @@
+{
+ "format": "genline-defaults",
+ "v": 1,
+ "version": 1,
+ "published": "2026-12-14T11:35:44.290Z",
+ "categories": [
+  {
+   "id": "c-rent",
+   "name": "Rent",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-mortgage",
+   "name": "Mortgage",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-property-tax",
+   "name": "Property Tax",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-home-insurance",
+   "name": "Home Insurance",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-maintenance-repairs",
+   "name": "Maintenance / Repairs",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-home-care",
+   "name": "Home Care",
+   "group": "Housing",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-gas-heating",
+   "name": "Gas - Heating",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-electricity",
+   "name": "Electricity",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-water-sewer",
+   "name": "Water / Sewer",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-internet",
+   "name": "Internet",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-phone",
+   "name": "Phone",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-other-utilities",
+   "name": "Other Utilities",
+   "group": "Utilities",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-vehicle-payments",
+   "name": "Vehicle Payments",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-vehicle-insurance",
+   "name": "Vehicle Insurance",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-gasoline",
+   "name": "Gasoline",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-parking",
+   "name": "Parking",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-transit-rideshare",
+   "name": "Transit / Rideshare",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-vehicle-maintenance",
+   "name": "Vehicle Maintenance",
+   "group": "Transportation",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-life-insurance",
+   "name": "Life Insurance",
+   "group": "Insurance",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-health-insurance",
+   "name": "Health Insurance",
+   "group": "Insurance",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-childcare",
+   "name": "Childcare",
+   "group": "Family",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-kids-activities-spending",
+   "name": "Kids Activities / Spending",
+   "group": "Family",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-pet-care",
+   "name": "Pet Care",
+   "group": "Family",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-groceries",
+   "name": "Groceries",
+   "group": "Food",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-restaurant-takeout",
+   "name": "Restaurant / Takeout",
+   "group": "Food",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-coffee",
+   "name": "Coffee",
+   "group": "Food",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-personal-care-pharmacy",
+   "name": "Personal Care / Pharmacy",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-clothing",
+   "name": "Clothing",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-entertainment",
+   "name": "Entertainment",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-subscriptions",
+   "name": "Subscriptions",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-clubs-memberships",
+   "name": "Clubs / Memberships",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-travel-vacation",
+   "name": "Travel / Vacation",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-donations-gifts",
+   "name": "Donations / Gifts",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-medical-dental",
+   "name": "Medical / Dental",
+   "group": "Personal and lifestyle",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-shopping-home-products",
+   "name": "Shopping / Home Products",
+   "group": "Shopping and other",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-e-transfers-sent",
+   "name": "E-Transfers Sent",
+   "group": "Shopping and other",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-other-spending",
+   "name": "Other Spending",
+   "group": "Shopping and other",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-credit-card-spending",
+   "name": "Credit Card Spending",
+   "group": "Shopping and other",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-investments-savings",
+   "name": "Investments / Savings",
+   "group": "Savings and investments",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-resp",
+   "name": "RESP",
+   "group": "Savings and investments",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-debt-repayment",
+   "name": "Debt Repayment",
+   "group": "Debt, fees and tax",
+   "kind": "expense",
+   "type": "fixed",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-interest-charges",
+   "name": "Interest Charges",
+   "group": "Debt, fees and tax",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-bank-fees",
+   "name": "Bank Fees",
+   "group": "Debt, fees and tax",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-income-tax",
+   "name": "Income Tax",
+   "group": "Debt, fees and tax",
+   "kind": "expense",
+   "type": "periodic",
+   "frequency": "monthly"
+  },
+  {
+   "id": "c-advertising-and-promotion",
+   "name": "Advertising and Promotion",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8521",
+    "t777": "Advertising and promotion"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-meals-and-entertainment-business",
+   "name": "Meals and Entertainment (Business)",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8523",
+    "t777": "Food, beverages and entertainment",
+    "claimPct": 50
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-insurance",
+   "name": "Business Insurance",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8690",
+    "t777": "Other expenses"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-bank-charges-and-interest",
+   "name": "Business Bank Charges and Interest",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8710"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-licences-dues-and-memberships",
+   "name": "Licences, Dues and Memberships",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8760",
+    "t777": "Other expenses"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-office-expenses-and-software",
+   "name": "Office Expenses and Software",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8810",
+    "t777": "Supplies"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-office-supplies",
+   "name": "Office Supplies",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8811",
+    "t777": "Supplies"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-professional-fees",
+   "name": "Professional Fees",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8860",
+    "t777": "Accounting and legal fees"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-travel-and-lodging",
+   "name": "Business Travel and Lodging",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9200",
+    "t777": "Lodging"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-phone-and-internet",
+   "name": "Business Phone and Internet",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9220",
+    "t777": "Supplies"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-training-and-education",
+   "name": "Training and Education",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9270",
+    "t777": "Other expenses"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-client-gifts-and-appreciation",
+   "name": "Client Gifts and Appreciation",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "8521",
+    "t777": "Advertising and promotion"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-vehicle",
+   "name": "Business Vehicle",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9281",
+    "t777": "Motor vehicle expenses"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-business-parking",
+   "name": "Business Parking",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9281",
+    "t777": "Parking"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-home-office",
+   "name": "Home Office",
+   "group": "Work and business",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t2125": "9945",
+    "t777": "Work-space-in-the-home"
+   },
+   "features": [
+    "business",
+    "employment"
+   ]
+  },
+  {
+   "id": "c-employment-income",
+   "name": "Employment Income",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-self-employment-commission-income",
+   "name": "Self-Employment / Commission Income",
+   "group": "Income",
+   "kind": "income",
+   "taxLine": {
+    "t2125": "8000"
+   },
+   "features": [
+    "business"
+   ]
+  },
+  {
+   "id": "c-government-benefits",
+   "name": "Government Benefits",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-tax-refunds",
+   "name": "Tax Refunds",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-interest-and-investment-income",
+   "name": "Interest and Investment Income",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-refunds-reimbursements",
+   "name": "Refunds / Reimbursements",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-other-income",
+   "name": "Other Income",
+   "group": "Income",
+   "kind": "income"
+  },
+  {
+   "id": "c-rental-income",
+   "name": "Rental Income",
+   "group": "Rental property",
+   "kind": "income",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8141"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-advertising",
+   "name": "Rental Advertising",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8521"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-insurance",
+   "name": "Rental Insurance",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8690"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-mortgage-interest",
+   "name": "Rental Mortgage Interest",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8710"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-management-fees",
+   "name": "Rental Management Fees",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8871"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-repairs-and-maintenance",
+   "name": "Rental Repairs and Maintenance",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "8960"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-property-taxes",
+   "name": "Rental Property Taxes",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "9180"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-utilities",
+   "name": "Rental Utilities",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "9220"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "c-rental-other-expenses",
+   "name": "Rental Other Expenses",
+   "group": "Rental property",
+   "kind": "expense",
+   "type": "variable",
+   "frequency": "monthly",
+   "taxLine": {
+    "t776": "9270"
+   },
+   "features": [
+    "rental"
+   ]
+  },
+  {
+   "id": "sys-transfer",
+   "name": "Transfer",
+   "group": "Not budget spending",
+   "kind": "transfer"
+  },
+  {
+   "id": "sys-exclude",
+   "name": "Exclude from Budget",
+   "group": "Not budget spending",
+   "kind": "excluded"
+  }
+ ],
+ "inbox": {
+  "link": "https://genierfinancialservices10-my.sharepoint.com/:f:/g/personal/cory_kingsbury_genierfinancial_com/IgBtM0FpyxNTRZZBmMLW3geLATtgcn6uN4EgRn3KGIxoq50",
+  "key": {
+   "crv": "P-256",
+   "ext": true,
+   "key_ops": [],
+   "kty": "EC",
+   "x": "Cvmm0_FEFDGfx0MuN_T94D7IWqSGRH6iBeTPuzO3rtg",
+   "y": "FqCTD5CpLDx6KW8hpW9NPNwDIxS0xpWyppy6NWgvDuI"
+  }
+ },
+ "sig": "-T96KkwJ14I9SUn_p-nHU8mVaMxOXZ7ymlEy99rUoOwzv0J4GiocbcrCM46-UEgFtj3vxlLnY9HeAteKn5tvtg"
+}
